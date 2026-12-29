@@ -4,8 +4,8 @@
 
 **Ingeniería en Sistemas de Información, 4.º año en UTN FRRo · Rosario, Argentina**
 
-<a href="https://linkedin.com/in/TU-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="mailto:tu-email@ejemplo.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/enzo-ferrari-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:e.ferrari449@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <img src="https://img.shields.io/badge/Disponible-Remoto%20part--time-2ea043?style=for-the-badge" alt="Disponible para roles remotos part-time" />
 
 [Proyectos](#-proyectos-destacados) · [En el taller](#-en-el-taller) · [Stack](#-stack) · [Sobre mí](#-sobre-mí)
