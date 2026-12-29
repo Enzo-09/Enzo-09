@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Enzo Ferrari, desarrollo Full-Stack, Linux, eBPF e IA local" />
+<img src="./Assets/banner.svg" width="100%" alt="Enzo Ferrari, desarrollo Full-Stack, Linux, eBPF e IA local" />
 
 **Ingeniería en Sistemas de Información, 4.º año en UTN FRRo · Rosario, Argentina**
 
