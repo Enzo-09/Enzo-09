@@ -53,17 +53,17 @@ flowchart LR
     </td>
     <td width="33%" valign="top">
       <h3>🗺️ <a href="https://github.com/Enzo-09/mapa_servicios">mapa_servicios</a></h3>
-      <p><b>Geoespacial</b></p>
+      <p><b>Telemetria</b></p>
       <p>un dashboard de telemetría en tiempo real para procesos y actividad del kernel Linux (`C/eBPF`, `Go`, `WebSockets`, `React`, `react-globe.gl)
 
 ---</p>
-      <p><code>TypeScript</code> <code>React</code> <code>Leaflet</code> <code>REST API</code></p>
+      <p><code>TypeScript</code> <code>go</code> <code>Websockets</code> <code>React</code></p>
     </td>
     <td width="33%" valign="top">
-      <h3>⚙️ <a href="https://github.com/Enzo-09/dotfiles">dotfiles</a></h3>
-      <p><b>Mi entorno diario</b></p>
-      <p>CachyOS reproducible y pensado para el teclado: Hyprland, widgets en Quickshell, Lua, navegación estilo Vim y Fish.</p>
-      <p><code>Arch</code> <code>Hyprland</code> <code>Quickshell</code> <code>Lua</code> <code>Ghostty</code></p>
+      <h3>⚙️ <a href="https://github.com/Enzo-09/Barberia-BoilerPlate">Barberia</a></h3>
+      <p><b>En desarrollo</b></p>
+      <p>Un boilerplate de una barberia, con sistema de turnos, cobros y un administrador.</p>
+      <p> <code>React</code> <code>Typescript</code> <code>Prisma</code></p>
     </td>
   </tr>
 </table>
