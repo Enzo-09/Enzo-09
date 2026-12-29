@@ -54,7 +54,9 @@ flowchart LR
     <td width="33%" valign="top">
       <h3>🗺️ <a href="https://github.com/Enzo-09/mapa_servicios">mapa_servicios</a></h3>
       <p><b>Geoespacial</b></p>
-      <p>Explorá, filtrá y visualizá servicios sobre un mapa interactivo, con componentes reutilizables y estado cliente-servidor limpio.</p>
+      <p>un dashboard de telemetría en tiempo real para procesos y actividad del kernel Linux (`C/eBPF`, `Go`, `WebSockets`, `React`, `react-globe.gl)
+
+---</p>
       <p><code>TypeScript</code> <code>React</code> <code>Leaflet</code> <code>REST API</code></p>
     </td>
     <td width="33%" valign="top">
