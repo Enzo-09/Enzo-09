@@ -68,15 +68,7 @@ flowchart LR
   </tr>
 </table>
 
-## 🔬 En el taller
 
-**Rayos X**: dashboard de telemetría en tiempo real para procesos y actividad del kernel Linux.
-
-```mermaid
-flowchart LR
-    K["🐧 Kernel Linux"] -->|"C / eBPF"| G["Agente en Go"]
-    G -->|WebSockets| R["⚛️ React + react-globe.gl"]
-```
 
 También armo laboratorios de redes empresariales con **Cisco**, **Fortinet**, **Tailscale** y **WireGuard**.
 
