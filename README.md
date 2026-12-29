@@ -1,65 +1,75 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=190&section=header&text=Enzo%20Ferrari&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Systems%20Engineering%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20Linux%20%26%20eBPF%20%E2%80%A2%20Local%20AI&descAlignY=58&descSize=16" width="100%" />
+# Enzo Ferrari
 
-<!-- Dynamic Typing Subtitle -->
-<a href="https://github.com/Enzo-09">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+from+the+Linux+kernel+up+to+the+browser.;Autonomous+AI+pipelines%2C+full-stack+apps+%26+eBPF+telemetry.;CachyOS+%2B+Hyprland+%E2%80%94+engineered+for+control+%26+speed.;Systems+Engineering+%40+UTN+FRRo+%7C+Rosario%2C+Argentina." alt="Typing SVG" />
-</a>
+**Ingeniería en Sistemas · Desarrollo Full-Stack · Linux & eBPF · Automatización con IA Local**
+
+Rosario, Santa Fe, Argentina · UTN FRRo (4.º año)
 
 <br/>
 
-<!-- Contact & Links Badges -->
-<a href="https://linkedin.com/in/TU-LINKEDIN" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<a href="https://www.linkedin.com/in/enzo-ferrari-13b01334b/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" />
 </a>
-<a href="mailto:tu-email@ejemplo.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<a href="mailto:e.ferrari449@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
-<img src="https://img.shields.io/badge/Status-Open%20to%20Remote%20Roles-2ea043?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Disponible-Roles%20Remotos%20Part--Time-2ea043?style=for-the-badge" alt="Disponible para roles remotos part-time" />
 
 </div>
+
+<br/>
+
+<details>
+<summary><b>🌐 Looking for the English version? Click to expand</b></summary>
+<br/>
+
+**Enzo Ferrari** — 4th-year Information Systems Engineering student at **UTN FRRo** (Rosario, Argentina), open to part-time remote **Trainee / Junior** roles in **Full-Stack / Backend Engineering**, **Infrastructure**, or **Networking**.
+
+- **Focus:** TypeScript/React & Node.js/FastAPI systems, local LLM automation pipelines, low-level Linux observability (`C/eBPF`, `Go`), and self-hosted networking (`Docker`, `Tailscale`, `WireGuard`).
+- **Featured Work:** [`yt-story-lab`](https://github.com/Enzo-09/proyecto_verano_2026-2027) (autonomous local-AI video production pipeline), [`mapa_servicios`](https://github.com/Enzo-09/mapa_servicios) (interactive geospatial web app), [`TP_DS_FQRS`](https://github.com/Enzo-09/TP_DS_FQRS) (full-stack platform with HTTP-only JWT auth & Mercado Pago integration), and [`dotfiles`](https://github.com/Enzo-09/dotfiles) (CachyOS + Hyprland + Quickshell).
+
+</details>
 
 ---
 
 ### `whoami`
 
 ```yaml
-name: Enzo Ferrari
-location: Rosario, Santa Fe, Argentina
-education: B.S. in Information Systems Engineering @ UTN FRRo (4th year)
-focus:
-  - Backend & Full-Stack Architecture (TypeScript, Python, Go)
-  - Local LLM Pipelines & Applied AI Automation
-  - Low-Level Linux Telemetry & Kernel Observability (C / eBPF)
-  - Infrastructure, Networking & Self-Hosted Systems
-os: CachyOS (Arch) + Hyprland + Quickshell
-philosophy: "Control, visibility, and zero unnecessary abstractions."
-off_the_keyboard: [Brazilian Jiu-Jitsu, Formula 1, Specialty Coffee & Mate]
+nombre: Enzo Ferrari
+ubicacion: Rosario, Santa Fe, Argentina
+formacion: Ingeniería en Sistemas de Información @ UTN FRRo (4.º año)
+enfoque:
+  - Arquitectura Backend & Full-Stack (TypeScript, Python, Go)
+  - Pipelines de automatización con LLMs locales (Ollama, Whisper, FFmpeg)
+  - Telemetría en Linux y observabilidad a bajo nivel (C / eBPF)
+  - Infraestructura, redes y sistemas autoalojados
+entorno: CachyOS (Arch) + Hyprland + Quickshell
+filosofia: "Control total, visibilidad real y cero abstracciones innecesarias."
+fuera_del_teclado: [Brazilian Jiu-Jitsu, Fórmula 1, Café & Mate]
 ```
 
-I like understanding systems all the way down—whether that means wiring up **local AI media pipelines**, shipping full-stack apps with real payment flows, building geospatial web tools, or tracing Linux syscalls in **C/eBPF**.
+Me gusta entender los sistemas de punta a punta: desde diseñar interfaces limpias en **React + TypeScript** y backends con pagos reales, hasta orquestar **pipelines autónomos con IA local**, diseñar redes empresariales o inspeccionar syscalls del kernel Linux con **C/eBPF**.
 
 ---
 
-### Featured Projects
+### Proyectos destacados
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🎬 <a href="https://github.com/Enzo-09/proyecto_verano_2026-2027">yt-story-lab</a> — Autonomous Media Engine</h4>
+      <h4>🎬 <a href="https://github.com/Enzo-09/proyecto_verano_2026-2027">yt-story-lab</a> — Motor autónomo de video</h4>
       <p>
-        End-to-end multi-channel video production and publishing studio powered by local open-source LLMs. Automates scripting, neural TTS synthesis, Whisper audio alignment, FFmpeg video rendering, metadata packaging, and Playwright upload workflows.
+        Estudio automatizado de producción y publicación de video multi-canal impulsado por LLMs locales. Orquesta guionado con Ollama, síntesis de voz neural, alineación de audio con Whisper, renderizado programático en FFmpeg, empaquetado de metadata y carga automatizada con Playwright.
       </p>
       <p>
         <code>Python</code> <code>FastAPI</code> <code>React</code> <code>Ollama</code> <code>Whisper</code> <code>FFmpeg</code> <code>Playwright</code>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>🗺️ <a href="https://github.com/Enzo-09/mapa_servicios">mapa_servicios</a> — Interactive Services Map</h4>
+      <h4>🗺️ <a href="https://github.com/Enzo-09/mapa_servicios">mapa_servicios</a> — Mapa interactivo de servicios</h4>
       <p>
-        Geospatial web application for discovering, filtering, and visualizing local services on an interactive map, built with reusable map components and clean client-server state management.
+        Aplicación web geoespacial orientada a explorar, filtrar y visualizar servicios sobre un mapa interactivo, diseñada con componentes reutilizables de mapeo y gestión limpia de estado cliente-servidor.
       </p>
       <p>
         <code>TypeScript</code> <code>React</code> <code>Leaflet</code> <code>REST API</code>
@@ -68,18 +78,18 @@ I like understanding systems all the way down—whether that means wiring up **l
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🏛️ <a href="https://github.com/Enzo-09/TP_DS_FQRS">TP_DS_FQRS</a> — Full-Stack Web Platform</h4>
+      <h4>🏛️ <a href="https://github.com/Enzo-09/TP_DS_FQRS">TP_DS_FQRS</a> — Plataforma web Full-Stack</h4>
       <p>
-        Complete full-stack management platform (graded 10/10 at UTN FRRo) featuring role-based workflows, HTTP-only JWT cookie authentication, relational persistence, and end-to-end payment integration via Mercado Pago Checkout Pro.
+        Aplicación web integral desarrollada en la UTN FRRo (calificación 10/10). Incluye flujos por roles, autenticación con JWT en cookies HTTP-only, persistencia relacional en MySQL e integración completa de cobros con Mercado Pago Checkout Pro.
       </p>
       <p>
         <code>React</code> <code>TypeScript</code> <code>Node.js</code> <code>Express</code> <code>MikroORM</code> <code>MySQL</code> <code>Mercado Pago</code>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4>⚙️ <a href="https://github.com/Enzo-09/dotfiles">dotfiles</a> — Arch & Hyprland Setup</h4>
+      <h4>⚙️ <a href="https://github.com/Enzo-09/dotfiles">dotfiles</a> — Entorno Arch & Hyprland</h4>
       <p>
-        Daily-driver CachyOS desktop environment tuned for keyboard-first speed and minimal friction. Features custom Hyprland configs, Quickshell widgets, Lua automation, Vim-style window navigation, and Fish shell tooling.
+        Configuración reproducible de mi entorno diario en CachyOS optimizado para trabajar desde el teclado sin fricción: Hyprland, widgets en Quickshell, automatizaciones en Lua, navegación estilo Vim y tooling en Fish.
       </p>
       <p>
         <code>Arch Linux</code> <code>Hyprland</code> <code>Quickshell</code> <code>Lua</code> <code>Fish</code> <code>Ghostty</code>
@@ -88,51 +98,52 @@ I like understanding systems all the way down—whether that means wiring up **l
   </tr>
 </table>
 
-> **Also building:** **Rayos X**, a real-time Linux process & kernel telemetry dashboard (`C/eBPF`, `Go`, `WebSockets`, `React`, `react-globe.gl`), alongside enterprise networking topologies (`Cisco`, `Fortinet`, `Tailscale`, `WireGuard`).
+> **En desarrollo:** **Rayos X**, un dashboard de telemetría en tiempo real para procesos y actividad del kernel Linux (`C/eBPF`, `Go`, `WebSockets`, `React`, `react-globe.gl`), además de laboratorios de redes empresariales (`Cisco`, `Fortinet`, `Tailscale`, `WireGuard`).
 
 ---
 
-### Tech Stack
+### Stack tecnológico
 
-<div align="center">
+**Lenguajes y Frameworks**
 
-**Languages & Frameworks**
-<br/>
-<img src="https://skillicons.dev/icons?i=ts,py,go,c,lua,react,tailwind,nodejs,express,nestjs,fastapi" />
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
-<br/><br/>
+**Datos, Infraestructura, Linux e IA Local**
 
-**Databases, Infra & Tooling**
-<br/>
-<img src="https://skillicons.dev/icons?i=mysql,prisma,docker,linux,arch,bash,git,github" />
-
-</div>
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
+![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white)
+![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white)
 
 <details>
-<summary><b>More tools, networking & local AI ecosystem</b></summary>
+<summary><b>Más herramientas, redes y ecosistema</b></summary>
 <br/>
 
-- **Local AI & Media:** Ollama, LM Studio, Whisper, Kokoro ONNX / Edge-TTS, FFmpeg, Playwright, Pydantic
-- **Frontend & Geospatial:** Zustand, Axios, Leaflet, React Flow, `react-globe.gl`, QGIS
-- **Networking & Systems:** eBPF, WireGuard, Tailscale, `tcpdump`, `nmap`, SSH Hardening, MikroTik, Cisco & Fortinet topologies, Cowrie honeypots
+- **IA Local y Media:** Ollama, LM Studio, Whisper, Kokoro ONNX / Edge-TTS, FFmpeg, Playwright, Pydantic
+- **Frontend y Geoespacial:** Zustand, Axios, Leaflet, React Flow, `react-globe.gl`, QGIS
+- **Sistemas y Redes:** eBPF, WireGuard, Tailscale, `tcpdump`, `nmap`, SSH Hardening, MikroTik, topologías Cisco & Fortinet, honeypots Cowrie
 
 </details>
 
 ---
 
-### GitHub Activity
-
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Enzo-09&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Enzo-09&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Enzo-09&theme=tokyonight&hide_border=true&background=0d1117" />
-</div>
-
----
-
-<div align="center">
-  <i>Always building, profiling, and breaking things on purpose.</i>
+  <i>Siempre construyendo, midiendo y rompiendo cosas a propósito para entender cómo funcionan.</i>
 </div>
